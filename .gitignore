@@ -1,0 +1,29 @@
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# Base de datos y respaldos
+*.sql
+*.sql.gz
+backups/
+db_data/
+wordpress_data/
+
+# Archivos de WordPress
+wp-content/uploads/
+wp-content/cache/
+
+# Dependencias
+node_modules/
+vendor/
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+
+# Certificados
+*.pem
+*.key
